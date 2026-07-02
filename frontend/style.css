@@ -1,0 +1,609 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+/* ===========================
+   Variables
+=========================== */
+
+:root{
+
+    --bg1:#FFFDF8;
+    --bg2:#F6F8FF;
+
+    --card:#ffffff;
+
+    --primary:#5B7CFA;
+
+    --primary-dark:#4364dd;
+
+    --text:#333333;
+
+    --light-text:#6f6f6f;
+
+    --border:#E5E7EB;
+
+    --shadow:0 10px 35px rgba(0,0,0,.08);
+
+    --radius:20px;
+
+}
+
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(to bottom,var(--bg1),var(--bg2));
+
+    min-height:100vh;
+
+    color:var(--text);
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:50px 20px;
+
+}
+
+
+/* ===========================
+   Container
+=========================== */
+
+.container{
+
+    width:100%;
+
+    max-width:850px;
+
+}
+
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+
+header h1{
+
+    font-family:'Merriweather',serif;
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    margin-bottom:12px;
+
+}
+
+
+.tagline{
+
+    color:var(--light-text);
+
+    font-size:1rem;
+
+    letter-spacing:.5px;
+
+}
+
+
+/* ===========================
+   Journal Card
+=========================== */
+
+.journal-card{
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:35px;
+
+}
+
+
+/* ===========================
+   Input Groups
+=========================== */
+
+.input-group{
+
+    margin-bottom:28px;
+
+}
+
+
+.input-group label{
+
+    display:block;
+
+    font-weight:600;
+
+    margin-bottom:10px;
+
+    font-size:1rem;
+
+}
+
+
+/* ===========================
+   Inputs
+=========================== */
+
+input,
+textarea{
+
+    width:100%;
+
+    border:1px solid var(--border);
+
+    border-radius:15px;
+
+    padding:14px 18px;
+
+    font-size:1rem;
+
+    font-family:'Poppins',sans-serif;
+
+    transition:.3s;
+
+    background:white;
+
+}
+
+
+input:focus,
+textarea:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(91,124,250,.15);
+
+}
+
+
+textarea{
+
+    resize:vertical;
+
+    min-height:250px;
+
+    line-height:1.7;
+
+}
+
+
+/* ===========================
+   Mood Wheel Placeholder
+=========================== */
+
+#moodWheel{
+
+    width:260px;
+
+    height:260px;
+
+    margin:20px auto;
+
+    border:3px dashed #d7dffb;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#9aa8e8;
+
+    font-weight:500;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+
+#moodWheel:hover{
+
+    border-color:var(--primary);
+
+}
+
+
+#selectedMood{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    color:var(--light-text);
+
+    font-size:1rem;
+
+}
+
+
+#selectedMood span{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+
+/* ===========================
+   Button
+=========================== */
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+button:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 18px rgba(91,124,250,.25);
+
+}
+
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+
+/* ===========================
+   Response Card
+=========================== */
+
+.response-card{
+
+    margin-top:35px;
+
+    background:white;
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:35px;
+
+}
+
+
+.response-card h2{
+
+    color:var(--primary);
+
+    font-family:'Merriweather',serif;
+
+    margin-bottom:20px;
+
+}
+
+
+#aiResponse{
+
+    line-height:1.9;
+
+    text-align:justify;
+
+    color:#444;
+
+}
+
+
+/* ===========================
+   Smooth Fade
+=========================== */
+
+.journal-card,
+.response-card{
+
+    animation:fadeIn .6s ease;
+
+}
+
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    header h1{
+
+        font-size:2.4rem;
+
+    }
+
+    .journal-card,
+    .response-card{
+
+        padding:25px;
+
+    }
+
+    #moodWheel{
+
+        width:220px;
+
+        height:220px;
+
+    }
+
+}
+
+/*=========================================
+            MOOD WHEEL
+=========================================*/
+
+.wheel-container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+
+    margin-top:25px;
+
+}
+
+
+#pointer{
+
+    position:absolute;
+
+    top:-25px;
+
+    font-size:28px;
+
+    color:#5B7CFA;
+
+    z-index:999;
+
+}
+
+
+#moodWheel{
+
+    width:330px;
+    height:330px;
+
+    border-radius:50%;
+
+    border:4px dashed #D8E2FF;
+
+    position:relative;
+
+    transition:transform .25s ease;
+
+    user-select:none;
+
+    cursor:grab;
+
+    background:white;
+
+}
+
+
+#moodWheel:active{
+
+    cursor:grabbing;
+
+}
+
+
+.mood{
+
+    position:absolute;
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    background:white;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+    transition:.25s;
+
+}
+
+
+.mood:hover{
+
+    transform:scale(1.15);
+
+}
+
+
+.selected{
+
+    background:#5B7CFA;
+
+    color:white;
+
+    transform:scale(1.25);
+
+    box-shadow:
+        0 0 0 8px rgba(91,124,250,.15),
+        0 0 18px rgba(91,124,250,.45),
+        0 0 30px rgba(91,124,250,.25);
+
+    animation:pulse 1.2s infinite;
+
+}
+
+
+#wheelCenter{
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    background:linear-gradient(145deg,#6E8BFF,#4C68F0);
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:100;
+
+    box-shadow:
+        0 12px 30px rgba(91,124,250,.35);
+
+}
+
+#centerEmoji{
+
+    font-size:44px;
+
+}
+
+#centerMood{
+
+    margin-top:8px;
+
+    font-weight:600;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        box-shadow:
+        0 0 0 5px rgba(91,124,250,.25),
+        0 0 15px rgba(91,124,250,.35);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 0 12px rgba(91,124,250,.08),
+        0 0 35px rgba(91,124,250,.45);
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 0 5px rgba(91,124,250,.25),
+        0 0 15px rgba(91,124,250,.35);
+
+    }
+
+}

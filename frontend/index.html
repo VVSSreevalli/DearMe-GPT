@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DearMe - Your Personal AI Journal</title>
+
+    <link rel="stylesheet" href="/frontend/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header>
+
+            <h1>💙 DearMe</h1>
+
+            <p class="tagline">
+                Every story deserves to be heard.
+            </p>
+
+        </header>
+
+
+        <!-- Journal Form -->
+
+        <section class="journal-card">
+
+            <form id="journalForm">
+
+                <!-- Date -->
+
+                <div class="input-group">
+
+                    <label for="date">
+                        📅 Today's Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required>
+
+                </div>
+
+
+                <!-- Title -->
+
+                <div class="input-group">
+
+                    <label for="title">
+                        📝 Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="Give today's page a title..."
+                        required>
+
+                </div>
+
+
+                <!-- Mood -->
+
+                <!-- Mood Wheel -->
+
+                <div class="input-group">
+
+                    <label>
+                        🌈 How does today feel?
+                    </label>
+
+                    <div class="wheel-container">
+
+                        <div id="pointer">
+                            ▲
+                        </div>
+
+                        <div id="moodWheel">
+
+                        </div>
+
+                        <div id="wheelCenter">
+
+                            <span id="centerEmoji">😊</span>
+
+                            <p id="centerMood">Happy</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Diary -->
+
+                <div class="input-group">
+
+                    <label for="diary">
+                        ✍ Today's Thoughts
+                    </label><br>
+
+                    <textarea
+                        id="diary"
+                        name="diary"
+                        rows="12"
+                        placeholder="Write whatever is on your mind..."
+                        required></textarea>
+
+                </div>
+
+
+                <!-- Submit -->
+
+                <button type="submit">
+
+                    Lock It In.....
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+
+        <!-- AI Response -->
+
+        <section
+            id="responseSection"
+            class="response-card"
+            hidden>
+
+            <h2>
+
+                💙 DearMe's Reflection
+
+            </h2>
+
+            <p id="aiResponse">
+
+            </p>
+
+        </section>
+
+
+    </main>
+
+    <script src="/frontend/script.js"></script>
+
+</body>
+
+</html>
